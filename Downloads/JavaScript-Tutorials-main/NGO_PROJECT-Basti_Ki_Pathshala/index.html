@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CodeShala NGO</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src="logo.jpg" alt="CodeShala Logo" width="40" height="40" class="d-inline-block align-text-top">
+      CodeShala
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#volunteer">Volunteer</a></li>
+        <li class="nav-item"><a class="nav-link" href="#donate"><strong>Donate</strong></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero-section d-flex flex-column justify-content-center align-items-center text-center">
+  <div class="intro-text mt-5 pt-5">
+    <h1>Welcome to CodeShala Foundation</h1>
+    <p>Empowering students through code and compassion.</p>
+  </div>
+</div>
+
+<!-- About Section -->
+<section id="about" class="about-us-box mx-auto my-5 text-center">
+  <h2 class="about-heading">About Us</h2>
+  <p class="about-text">
+    <b>CodeShala Foundation</b> is a student-led non-profit organization dedicated to educating, mentoring, and empowering young minds in the field of technology. 
+    We believe that access to quality tech education should not be limited by background, location, or financial status. That’s why we work tirelessly to bring coding, digital literacy, and tech mentorship to students from all walks of life. <br><br>
+
+    At <strong>CodeShala</strong>, our mission is to ignite curiosity, build confidence, and foster innovation through practical and project-based learning. 
+    We conduct free coding classes, workshops, mentorship programs, and community events that introduce students to the world of programming, web development, problem-solving, and emerging technologies.
+    <br>
+
+    What sets us apart is our peer-to-peer learning model, where passionate students teach and inspire fellow learners, creating a ripple effect of knowledge and growth. Our volunteers — ranging from college students to tech professionals — form the backbone of our initiatives. <hr> <br>
+
+    <b>Join Us in Making a Difference</b> <br>
+    Whether you're a student who wants to learn, a mentor who wants to guide, or a changemaker who wants to contribute — CodeShala welcomes you.
+    <br>
+    Let’s come together to bridge the digital divide and create a future where every student has the tools and guidance to thrive in tech.
+
+    <br> <strong>Be a part of the change. Join CodeShala today.</strong>
+    </p>
+</section>
+
+<!-- Volunteer Form Section -->
+<section id="volunteer" class="volunteer-form container my-5">
+  <h2 class="text-center mb-4">Volunteer with Us</h2>
+  <form class="row g-3">
+    <div class="col-md-6">
+      <label for="name" class="form-label">Full Name</label>
+      <input type="text" class="form-control" id="name" required>
+    </div>
+    <div class="col-md-6">
+      <label for="email" class="form-label">Email Address</label>
+      <input type="email" class="form-control" id="email" required>
+    </div>
+    <div class="col-md-6">
+      <label for="phone" class="form-label">Phone Number</label>
+      <input type="tel" class="form-control" id="phone" required>
+    </div>
+    <div class="col-md-6">
+      <label for="interest" class="form-label">Area of Interest</label>
+      <select id="interest" class="form-select" required>
+        <option selected disabled>Choose...</option>
+        <option>Teaching</option>
+        <option>Fundraising</option>
+        <option>Event Support</option>
+        <option>Technical Help</option>
+      </select>
+    </div>
+    <div class="col-12">
+      <label for="message" class="form-label">Tell us why you want to volunteer:</label>
+      <textarea class="form-control" id="message" rows="4" required></textarea>
+    </div>
+    <div class="col-12 text-center">
+      <button type="submit" class="btn btn-primary px-5">Submit</button>
+    </div>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer class="text-center py-4 bg-dark text-white">
+  <p>CodeShala Foundation | All Rights Reserved</p>
+  <address>
+    XYZ Colony Industrial Area, Kota Rajasthan, 210507<br>
+    Phone: <strong>1234567890</strong><br>
+    Email: <strong>abc888@gmail.com</strong>
+  </address>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
